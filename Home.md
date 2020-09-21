@@ -16,6 +16,17 @@ rake build
 
 This process take several hours and should not show any errors in end lines of script
 
+After that call `rake archive` task to create archive with all compiled programs
+
+This archive should be uploaded to `s3` via browser by this [link](https://s3.console.aws.amazon.com/s3/buckets/document-editors-compiled-used-build-tools/?region=us-west-2&tab=overview) (Require login to our corporate account)
+
+After upload started I usually just check DesktopEditors, since it's pretty easy task to run it via
+```
+cd out/linux_64/onlyoffice/desktopeditors/
+LD_LIBRARY_PATH=./ ./DesktopEditors
+```
+And check that all three document can be created
+
 ## After release: check rpm version in repo
 
 Run fresh new Centos (7 or 8) without installed DocumentServer
