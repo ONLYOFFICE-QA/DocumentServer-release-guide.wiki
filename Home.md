@@ -101,3 +101,11 @@ dpkg -I onlyoffice-documentserver_amd64.deb
 rpm -qip onlyoffice-documentserver.x86_64.rpm
 
 ```
+
+## After release: check from https://www.onlyoffice.com/download-integration.aspx
+
+There is only windows version is downloading from this page
+Check it by 
+```
+exiftool onlyoffice-documentserver-de.exe
+```
