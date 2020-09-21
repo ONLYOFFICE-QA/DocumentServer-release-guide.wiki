@@ -36,3 +36,16 @@ After those steps read [repo install guide](https://github.com/ONLYOFFICE-QA/doc
 Next, after script finished installation 
 1. Check that version is correct: `sudo yum list | grep onlyoffice-documentserver`
 2. Open in browser localhost and check that all 3 editors are correct
+
+## After release: Close all bugs with 'Fixed' status on github.com
+
+Check those bugs via [this search](https://github.com/ONLYOFFICE/DocumentServer/issues?q=is%3Aopen+is%3Aissue+label%3Afixed)
+
+**MAKE SURE THAT BUG IS FIXED ON THIS VERSION**
+
+For example most issues are fixed on next major release, it's pretty rare to fix bug from github in hotfix.
+
+If issue is fixed on this version - close it with 
+```
+DocumentServer vX.X.X is release. This bug should be fixed
+```
