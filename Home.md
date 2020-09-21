@@ -59,3 +59,5 @@ Copy paste manually parts until blank space and xdg-open to run each docker cont
 After it finished downloading browser should open
 
 Check that version in browser is correct
+
+Do this for all 4 package versions
