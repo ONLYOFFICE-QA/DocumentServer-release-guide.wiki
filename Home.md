@@ -15,3 +15,20 @@ rake build
 ```
 
 This process take several hours and should not show any errors in end lines of script
+
+## After release: check rpm version in repo
+
+Run fresh new Centos (7 or 8) without installed DocumentServer
+Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer
+
+```
+## Install all latest updates
+sudo yum -y clean all
+sudo yum -y update 
+
+## Install repo with installation script
+sudo yum -y install git
+git clone https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual
+```
+
+After those steps read [repo install guide](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual/blob/master/README.md)
