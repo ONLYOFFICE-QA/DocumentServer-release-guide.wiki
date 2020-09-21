@@ -49,3 +49,13 @@ If issue is fixed on this version - close it with
 ```
 DocumentServer vX.X.X is release. This bug should be fixed
 ```
+
+## After release: Check deb version in dockers
+
+Use [this](https://gist.github.com/ShockwaveNN/ce22aa583fc823e26b249a81c462df17) script 
+
+Copy paste manually parts until blank space and xdg-open to run each docker container
+
+After it finished downloading browser should open
+
+Check that version in browser is correct
