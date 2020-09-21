@@ -3,6 +3,7 @@ This page describe in details process of task, needed to release of DocumentServ
 ## After release: Compile from source code
 
 Currently `Rakefile` neede to run rake task not on `master` branch
+
 Just copy content of https://github.com/ONLYOFFICE/build_tools/blob/develop/Rakefile from develop to master locally
 
 ```
