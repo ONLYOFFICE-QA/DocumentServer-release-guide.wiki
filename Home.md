@@ -72,3 +72,16 @@ After it finished downloading browser should open
 Check that version in browser is correct
 
 Do this for all 4 package versions
+
+## After release: check deb version in repo
+
+Check via [this](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual) project
+
+By default all Dockerfiles for debian based systems will install `onlyoffice-documentserver`
+Could be changed via ENV `DS_PRODUCT` to another
+
+Better to change all 4 product in different combination, for example
+* `onlyoffice-documentserver` on Ubuntu 20.04
+* `onlyoffice-documentserver-ie` on Ubuntu 18.04
+* `onlyoffice-documentserver-de` on Ubuntu 16.04
+* `onlyoffice-documentserver-ee` on Debian 10
