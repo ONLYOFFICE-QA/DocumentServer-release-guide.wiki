@@ -34,5 +34,5 @@ git clone https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual
 After those steps read [repo install guide](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual/blob/master/README.md)
 
 Next, after script finished installation 
-1. Check that version is correct: `sudo yum list | grep onlyoffice-documentserveer`
+1. Check that version is correct: `sudo yum list | grep onlyoffice-documentserver`
 2. Open in browser localhost and check that all 3 editors are correct
