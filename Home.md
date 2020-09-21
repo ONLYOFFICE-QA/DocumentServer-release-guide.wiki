@@ -87,3 +87,17 @@ Better to change all 4 product in different combination, for example
 * `onlyoffice-documentserver-ee` on Debian 10
 
 After container build - run it with `docker run -it -p 80:80 container_id` and open http://localhost, to check that everything fine
+
+## After release: check https://sourceforge.net/projects/teamlab/files/ONLYOFFICE_DocumentServer/
+
+Download all 3 platform version of DocumentServer
+
+sourceforge servers sometimes painfully slow, so be patient
+
+Check versions by linux commands:
+```
+exiftool onlyoffice-documentserver.exe
+dpkg -I onlyoffice-documentserver_amd64.deb
+rpm -qip onlyoffice-documentserver.x86_64.rpm
+
+```
