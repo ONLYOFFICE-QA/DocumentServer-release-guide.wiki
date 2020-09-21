@@ -85,3 +85,5 @@ Better to change all 4 product in different combination, for example
 * `onlyoffice-documentserver-ie` on Ubuntu 18.04
 * `onlyoffice-documentserver-de` on Ubuntu 16.04
 * `onlyoffice-documentserver-ee` on Debian 10
+
+After container build - run it with `docker run -it -p 80:80 container_id` and open http://localhost, to check that everything fine
