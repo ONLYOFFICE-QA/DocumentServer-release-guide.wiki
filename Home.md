@@ -1,5 +1,11 @@
 This page describe in details process of task, needed to release of DocumentServer
 
+## Rebranding in Docs
+
+Actually this is check of customization options of DocumentServer
+
+This task decribed [here](https://github.com/ONLYOFFICE/testing-documentserver#how-to-run-customization-test)
+
 ## After release: Compile from source code
 
 Currently `Rakefile` needed to run rake task not on `master` branch
