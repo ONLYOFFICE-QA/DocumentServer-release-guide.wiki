@@ -1,4 +1,9 @@
-This page describe in details process of task, needed to release of DocumentServer
+This page describe in details process of task, needed to release of DocumentServer.
+
+## Check web documentbuilder
+
+Using [this](https://github.com/ONLYOFFICE/doc-builder-testing) project run `rake` task `rake run_tests_on_web`  
+**Make sure [this](https://github.com/ONLYOFFICE/doc-builder-testing/blob/1fe683decc0ebc06ba10324d39e32e6da7bec449/lib/doc_builder_testing/web_doc_builder_wrapper.rb#L15) line has correct server, change it if server is another (f.e. kim.teamlab.info)**
 
 ## Rebranding in Docs
 
