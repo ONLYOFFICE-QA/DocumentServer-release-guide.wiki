@@ -13,15 +13,10 @@ This task decribed [here](https://github.com/ONLYOFFICE/testing-documentserver#h
 
 ## After release: Compile from source code
 
-Currently `Rakefile` needed to run rake task not on `master` branch
-
-There is a step to wget https://github.com/ONLYOFFICE/build_tools/blob/develop/Rakefile from develop to master locally
-
 ```
 git clone https://github.com/ONLYOFFICE/build_tools.git
 cd build_tools
 git checkout -f master
-wget https://github.com/ONLYOFFICE/build_tools/blob/develop/Rakefile
 rake build
 ```
 
