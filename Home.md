@@ -44,7 +44,7 @@ sudo dnf -y clean all
 sudo dnf -y update 
 
 ## Install the current documentserver version with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
-sudo yum -y install git
+sudo dnf -y install git
 git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
 cd OneClickInstall-Docs
 bash docs-enterprise-install.sh # choose N when the install option appears
