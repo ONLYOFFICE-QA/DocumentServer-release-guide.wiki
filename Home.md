@@ -35,24 +35,29 @@ And check that all three document can be created
 
 ## After release: check rpm version in repo
 
-Run fresh new Centos (7 or 8) without installed DocumentServer
+Run fresh new **Centos Stream** (8 or 9) without installed DocumentServer
 Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer
 
 ```
 ## Install all latest updates
-sudo yum -y clean all
-sudo yum -y update 
+sudo dnf -y clean all
+sudo dnf -y update 
 
-## Install repo with installation script
+## Install the current documentserver version with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
 sudo yum -y install git
-git clone https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual
+git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
+cd OneClickInstall-Docs
+bash docs-enterprise-install.sh # choose N when the install option appears
+
+## Add new repo after instalation and update to the new documentserver version
+sudo dnf config-manager --add-repo https://s3.eu-west-1.amazonaws.com/repo-doc-onlyoffice-com/repo/centos/onlyoffice-dev-*.*.*.repo
+sudo dnf update onlyoffice-documentserver-ee-*.*.*-**
 ```
-
-After those steps read [repo install guide](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual/blob/master/README.md)
-
 Next, after script finished installation 
-1. Check that version is correct: `sudo yum list | grep onlyoffice-documentserver`
+1. Check that version is correct: `sudo dnf list | grep onlyoffice-documentserver`
 2. Open in browser localhost and check that all 3 editors are correct
+
+**Deprecated**: [repo install guide](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual/blob/master/README.md)
 
 ## After release: Close all bugs with 'Fixed' status on github.com
 
