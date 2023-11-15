@@ -48,10 +48,6 @@ sudo dnf -y install git
 git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
 cd OneClickInstall-Docs
 bash docs-enterprise-install.sh # choose N when the install option appears
-
-## Add new repo after instalation and update to the new documentserver version
-sudo dnf config-manager --add-repo https://s3.eu-west-1.amazonaws.com/repo-doc-onlyoffice-com/repo/centos/onlyoffice-dev-*.*.*.repo
-sudo dnf update onlyoffice-documentserver-ee-*.*.*-**
 ```
 Next, after script finished installation 
 1. Check that version is correct: `sudo dnf list | grep onlyoffice-documentserver`
