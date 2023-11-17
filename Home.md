@@ -73,12 +73,10 @@ DocumentServer vX.X.X is release. This bug should be fixed
 Use [this](https://gist.github.com/ShockwaveNN/ce22aa583fc823e26b249a81c462df17) script 
 
 Copy paste manually parts until blank space and xdg-open to run each docker container
-
 After it finished downloading browser should open
-
 Check that version in browser is correct
-
-Do this for all 4 package versions
+Do this for all 4 package versions on the different OS:
+Debian, Centos, KylinOS
 
 ## After release: check deb version in repo
 
