@@ -48,6 +48,7 @@ sudo dnf -y update
 sudo dnf -y install git
 git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
 cd OneClickInstall-Docs
+
 sudo bash docs-enterprise-install.sh # choose N when the install option appears (for EE version, check on  RHEL 9)
 sudo bash docs-developer-install.sh # choose N when the install option appears (for DE version, check on Centos Stream 8)
 sudo bash docs-install.sh # choose N when the install option appears (for CE version, check on Centos 7)
@@ -95,6 +96,7 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install git -y
 git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
 cd OneClickInstall-Docs
+
 sudo bash docs-enterprise-install.sh # choose N when the install option appears (for EE version, Ubuntu 22.04)
 sudo bash docs-developer-install.sh # choose N when the install option appears (for DE version, Debian 12)
 sudo bash docs-install.sh # choose N when the install option appears (for CE version, Ubuntu 20.04)
