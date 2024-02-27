@@ -53,7 +53,7 @@ bash docs-install.sh # choose N when the install option appears (for CE version)
 ```
 Next, after script finished installation 
 1. Check that version is correct: `sudo dnf list | grep onlyoffice-documentserver`
-2. Open in browser localhost and check that all 5 editors are correct
+2. Open in browser localhost and check that all 4 editors are correct
 
 **Deprecated**: [repo install guide](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual/blob/master/README.md)
 
