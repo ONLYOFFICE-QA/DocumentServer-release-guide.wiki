@@ -47,11 +47,13 @@ sudo dnf -y update
 sudo dnf -y install git
 git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
 cd OneClickInstall-Docs
-bash docs-enterprise-install.sh # choose N when the install option appears
+bash docs-enterprise-install.sh # choose N when the install option appears (for EE version)
+bash docs-developer-install.sh # choose N when the install option appears (for DE version)
+bash docs-install.sh # choose N when the install option appears (for CE version)
 ```
 Next, after script finished installation 
 1. Check that version is correct: `sudo dnf list | grep onlyoffice-documentserver`
-2. Open in browser localhost and check that all 3 editors are correct
+2. Open in browser localhost and check that all 5 editors are correct
 
 **Deprecated**: [repo install guide](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual/blob/master/README.md)
 
