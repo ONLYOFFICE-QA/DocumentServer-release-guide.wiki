@@ -47,12 +47,12 @@ sudo dnf -y update
 sudo dnf -y install git
 git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
 cd OneClickInstall-Docs
-bash docs-enterprise-install.sh # choose N when the install option appears (for EE version)
-bash docs-developer-install.sh # choose N when the install option appears (for DE version)
-bash docs-install.sh # choose N when the install option appears (for CE version)
+bash docs-enterprise-install.sh # choose N when the install option appears (for EE version, check on  RHEL 9)
+bash docs-developer-install.sh # choose N when the install option appears (for DE version, check on Centos Stream 8)
+bash docs-install.sh # choose N when the install option appears (for CE version, check on Centos 7)
 ```
 Next, after script finished installation 
-1. Check that version is correct: `sudo dnf list | grep onlyoffice-documentserver`
+1. Check that version is correct: `sudo rpm -qa | grep onlyoffice-documentserver`
 2. Open in browser localhost and check that all 4 editors are correct
 
 **Deprecated**: [repo install guide](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual/blob/master/README.md)
@@ -82,18 +82,26 @@ Debian, Centos, KylinOS
 
 ## After release: check deb version in repo
 
-Check via [this](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual) project
+Run fresh new **Ubuntu** (22.04 and 20.04), **Debian** 12 without installed DocumentServer
+Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer
 
-By default all Dockerfiles for debian based systems will install `onlyoffice-documentserver`
-Could be changed via ENV `DS_PRODUCT` to another
+```
+## Install all latest updates
+sudo apt update && sudo apt upgrade
 
-Better to change all 4 product in different combination, for example
-* `onlyoffice-documentserver` on Ubuntu 20.04
-* `onlyoffice-documentserver-ie` on Ubuntu 18.04
-* `onlyoffice-documentserver-de` on Ubuntu 16.04
-* `onlyoffice-documentserver-ee` on Debian 10
+## Install the current documentserver version with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
+sudo apt -y install git
+git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
+cd OneClickInstall-Docs
+bash docs-enterprise-install.sh # choose N when the install option appears (for EE version, Ubuntu 22.04)
+bash docs-developer-install.sh # choose N when the install option appears (for DE version, Debian 12)
+bash docs-install.sh # choose N when the install option appears (for CE version, Ubuntu 20.04)
+```
+Next, after script finished installation 
+1. Check that version is correct: `dpkg -I | grep onlyoffice-documentserver`
+2. Open in browser localhost and check that all 4 editors are correct
 
-After container build - run it with `docker run -it -p 80:80 container_id` and open http://localhost, to check that everything fine
+Deprecated: [this](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual) project.
 
 ## After release: check https://sourceforge.net/projects/teamlab/files/ONLYOFFICE_DocumentServer/
 
