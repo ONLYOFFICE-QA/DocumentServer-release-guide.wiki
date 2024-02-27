@@ -43,7 +43,8 @@ Can be from DigitalOcean or can be VirtualBox image with snapshot done before in
 sudo dnf -y clean all
 sudo dnf -y update 
 
-## Install the current documentserver version with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
+## Install the current documentserver version 
+## with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
 sudo dnf -y install git
 git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
 cd OneClickInstall-Docs
@@ -89,7 +90,8 @@ Can be from DigitalOcean or can be VirtualBox image with snapshot done before in
 ## Install all latest updates
 sudo apt update && sudo apt upgrade
 
-## Install the current documentserver version with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
+## Install the current documentserver version 
+## with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
 sudo apt -y install git
 git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
 cd OneClickInstall-Docs
