@@ -35,7 +35,7 @@ And check that all three document can be created
 
 ## After release: check rpm version in repo
 
-Run fresh new **Centos Stream** (8 or 9) without installed DocumentServer
+Run fresh new **Centos Stream** (8 or 9), **RHEL** (8 or 9) without installed DocumentServer
 Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer
 
 ```
