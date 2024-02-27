@@ -88,11 +88,11 @@ Can be from DigitalOcean or can be VirtualBox image with snapshot done before in
 
 ```
 ## Install all latest updates
-sudo apt update && sudo apt upgrade
+sudo apt update && sudo apt upgrade -y
 
 ## Install the current documentserver version 
 ## with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
-sudo apt -y install git
+sudo apt install git -y
 git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
 cd OneClickInstall-Docs
 bash docs-enterprise-install.sh # choose N when the install option appears (for EE version, Ubuntu 22.04)
