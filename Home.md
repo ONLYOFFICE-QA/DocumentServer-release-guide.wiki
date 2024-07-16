@@ -84,7 +84,7 @@ Debian, Centos, KylinOS
 
 ## After release: check deb version in repo
 
-Run fresh new **Ubuntu** (22.04 and 20.04), **Debian** 12 without installed DocumentServer
+Run fresh new **Ubuntu** (22.04 and 24.04), **Debian** 12 without installed DocumentServer
 Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer
 
 ```
@@ -99,7 +99,7 @@ cd OneClickInstall-Docs
 
 sudo bash docs-enterprise-install.sh # choose N when the install option appears (for EE version, Ubuntu 22.04)
 sudo bash docs-developer-install.sh # choose N when the install option appears (for DE version, Debian 12)
-sudo bash docs-install.sh # choose N when the install option appears (for CE version, Ubuntu 20.04)
+sudo bash docs-install.sh # choose N when the install option appears (for CE version, Ubuntu 24.04)
 ```
 Next, after script finished installation 
 1. Check that version is correct: `dpkg-query -l | grep onlyoffice-documentserver`
