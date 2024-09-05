@@ -81,7 +81,7 @@ After it finished downloading browser should open \
 Check that version in browser is correct \
 Do this for all 3 package versions on the different OS: \
 Debian, Centos, KylinOS
-* In case of KylinOS it is necessary to add several parameters - read more in [the guide](https://helpcenter.onlyoffice.com/installation/docs-community-install-docker-kylinos.aspx).
+* In case of KylinOS it is necessary to add several parameters - read more in [the guide](https://helpcenter.onlyoffice.com/installation/docs-community-install-docker-kylinos.aspx). Also check editors in FireFox integrated browser and check custom security profile: kylin-seccomp7.json.
 
 ## After release: check deb version in repo
 
