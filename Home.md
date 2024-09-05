@@ -35,24 +35,34 @@ And check that all three document can be created
 
 ## After release: check rpm version in repo
 
-Run fresh new **Centos Stream** (9), **RHEL** (8 or 9) without installed DocumentServer
-Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer
+Run fresh new **Centos Stream** (9), **RHEL** (8 or 9) without installed DocumentServer. Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer.
 
+
+Install all latest updates
 ```
-## Install all latest updates
 sudo dnf -y clean all
 sudo dnf -y update 
-
-## Install the current documentserver version 
-## with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
+```
+Install the current documentserver version with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
+```
 sudo dnf -y install git
 git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
 cd OneClickInstall-Docs
-
-sudo bash docs-enterprise-install.sh # choose N when the install option appears (for EE version, check on  RHEL 8)
-sudo bash docs-developer-install.sh # choose N when the install option appears (for DE version, check on Centos Stream 9)
-sudo bash docs-install.sh # choose N when the install option appears (for CE version, check on RHEL 9)
 ```
+Install ONLYOFFICE-Docs on the each server:
+* EE version, check on  RHEL 8
+```
+sudo bash docs-enterprise-install.sh # choose N when the install option appears
+```
+* DE version, check on Centos Stream 9
+```
+sudo bash docs-developer-install.sh # choose N when the install option appears
+```
+* CE version, check on RHEL 9
+```
+sudo bash docs-install.sh # choose N when the install option appears
+```
+
 Next, after script finished installation 
 1. Check that version is correct: `sudo rpm -qa | grep onlyoffice-documentserver`
 2. Open in browser localhost and check that all 4 editors are correct
@@ -85,8 +95,7 @@ Debian, Centos, KylinOS
 
 ## After release: check deb version in repo
 
-Run 3 servers: fresh new **Ubuntu** (22.04 and 24.04), **Debian** 12 without installed DocumentServer
-Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer
+Run 3 servers: fresh new **Ubuntu** (22.04 and 24.04), **Debian** 12 without installed DocumentServer. Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer.
 
 Install all latest updates
 ```
