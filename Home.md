@@ -85,23 +85,34 @@ Debian, Centos, KylinOS
 
 ## After release: check deb version in repo
 
-Run fresh new **Ubuntu** (22.04 and 24.04), **Debian** 12 without installed DocumentServer
+Run 3 servers: fresh new **Ubuntu** (22.04 and 24.04), **Debian** 12 without installed DocumentServer
 Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer
 
+Install all latest updates
 ```
-## Install all latest updates
 sudo apt update && sudo apt upgrade -y
-
-## Install the current documentserver version 
-## with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
+```
+Install the current documentserver version with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
+```
 sudo apt install git -y
 git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
 cd OneClickInstall-Docs
-
-sudo bash docs-enterprise-install.sh # choose N when the install option appears (for EE version, Ubuntu 22.04)
-sudo bash docs-developer-install.sh # choose N when the install option appears (for DE version, Debian 12)
-sudo bash docs-install.sh # choose N when the install option appears (for CE version, Ubuntu 24.04)
 ```
+Install ONLYOFFICE-Docs on the each server:
+
+* EE version, Ubuntu 22.04
+```
+sudo bash docs-enterprise-install.sh # choose N when the install option appears
+```
+* DE version, Debian 12
+```
+sudo bash docs-developer-install.sh # choose N when the install option appears
+```
+* CE version, Ubuntu 24.04
+```
+sudo bash docs-install.sh # choose N when the install option appears
+```
+
 Next, after script finished installation 
 1. Check that version is correct: `dpkg-query -l | grep onlyoffice-documentserver`
 2. Open in browser localhost and check that all 4 editors are correct
