@@ -65,7 +65,7 @@ sudo bash docs-install.sh # choose N when the install option appears
 
 Next, after script finished installation 
 1. Check that version is correct: `sudo rpm -qa | grep onlyoffice-documentserver`
-2. Open in browser localhost and check that all 4 editors are correct
+2. Open in browser localhost and check that all 5 editors are correct
 
 **Deprecated**: [repo install guide](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual/blob/master/README.md)
 
@@ -124,7 +124,7 @@ sudo bash docs-install.sh # choose N when the install option appears
 
 Next, after script finished installation 
 1. Check that version is correct: `dpkg-query -l | grep onlyoffice-documentserver`
-2. Open in browser localhost and check that all 4 editors are correct
+2. Open in browser localhost and check that all 5 editors are correct
 
 **Deprecated:** [this](https://github.com/ONLYOFFICE-QA/documentserver-install-from-manual) project.
 
