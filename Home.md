@@ -84,7 +84,39 @@ DocumentServer vX.X.X is release. This bug should be fixed
 
 ## After release: Check deb version in dockers
 
-Use [this](https://gist.github.com/ShockwaveNN/ce22aa583fc823e26b249a81c462df17) script 
+Use this script
+```
+docker pull onlyoffice/documentserver
+docker run -itd -p 80:80 --name ds-release onlyoffice/documentserver
+sleep 90
+docker exec ds-release bash -c "dpkg -l | grep only"
+docker exec ds-release supervisorctl start all
+xdg-open http://localhost
+
+docker stop ds-release
+docker rm ds-release
+docker rmi onlyoffice/documentserver
+docker pull onlyoffice/documentserver-de
+docker run -itd -p 80:80 --name ds-de-release onlyoffice/documentserver-de
+sleep 90
+docker exec ds-de-release bash -c "dpkg -l | grep only"
+docker exec ds-de-release supervisorctl start all
+xdg-open http://localhost
+
+docker stop ds-de-release
+docker rm ds-de-release
+docker rmi onlyoffice/documentserver-de
+docker pull onlyoffice/documentserver-ee
+docker run -itd -p 80:80 --name ds-ee-release onlyoffice/documentserver-ee
+sleep 90
+docker exec ds-ee-release bash -c "dpkg -l | grep only"
+docker exec ds-ee-release supervisorctl start all
+xdg-open http://localhost
+
+docker stop ds-ee-release
+docker rm ds-ee-release
+docker rmi onlyoffice/documentserver-ee
+```
 
 Copy paste manually parts until blank space and xdg-open to run each docker container \
 After it finished downloading browser should open \
