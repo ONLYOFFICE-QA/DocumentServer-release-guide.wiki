@@ -38,8 +38,8 @@ And check that all three document can be created
 Run fresh new **Centos Stream** (9) or **RHEL** (8 or 9) without installed DocumentServer. Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer.
 
 
-Run instalation scripts to check all distributions: 
-Enterprise Edition
+Run instalation scripts to check all distributions:  
+* Enterprise Edition
 ```
 #!/bin/bash
 sudo dnf -y clean all
@@ -49,7 +49,7 @@ wget https://download.onlyoffice.com/docs/docs-enterprise-install.sh
 printf "n\n" | sudo bash docs-enterprise-install.sh
 sudo rpm -qa | grep onlyoffice-documentserver
 ```
-Developer Edition
+* Developer Edition
 ```
 #!/bin/bash
 sudo dnf -y clean all
@@ -59,7 +59,7 @@ wget https://download.onlyoffice.com/docs/docs-enterprise-install.sh
 printf "n\n" | sudo bash docs-enterprise-install.sh
 sudo rpm -qa | grep onlyoffice-documentserver
 ```
-Community Edition
+* Community Edition
 ```
 #!/bin/bash
 sudo dnf -y clean all
