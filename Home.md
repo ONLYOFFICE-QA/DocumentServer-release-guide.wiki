@@ -35,32 +35,39 @@ And check that all three document can be created
 
 ## After release: check rpm version in repo
 
-Run fresh new **Centos Stream** (9), **RHEL** (8 or 9) without installed DocumentServer. Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer.
+Run fresh new **Centos Stream** (9) or **RHEL** (8 or 9) without installed DocumentServer. Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer.
 
 
-Install all latest updates
+Run instalation scripts to check all distributions: 
+Enterprise Edition
 ```
+#!/bin/bash
 sudo dnf -y clean all
-sudo dnf -y update 
+sudo dnf -y update
+sudo dnf install wget -y
+wget https://download.onlyoffice.com/docs/docs-enterprise-install.sh
+printf "n\n" | sudo bash docs-enterprise-install.sh
+sudo rpm -qa | grep onlyoffice-documentserver
 ```
-Install the current documentserver version with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
+Developer Edition
 ```
-sudo dnf -y install git
-git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
-cd OneClickInstall-Docs
+#!/bin/bash
+sudo dnf -y clean all
+sudo dnf -y update
+sudo dnf install wget -y
+wget https://download.onlyoffice.com/docs/docs-enterprise-install.sh
+printf "n\n" | sudo bash docs-enterprise-install.sh
+sudo rpm -qa | grep onlyoffice-documentserver
 ```
-Install ONLYOFFICE-Docs on the each server:
-* EE version, check on  RHEL 8
+Community Edition
 ```
-sudo bash docs-enterprise-install.sh # choose N when the install option appears
-```
-* DE version, check on Centos Stream 9
-```
-sudo bash docs-developer-install.sh # choose N when the install option appears
-```
-* CE version, check on RHEL 9
-```
-sudo bash docs-install.sh # choose N when the install option appears
+#!/bin/bash
+sudo dnf -y clean all
+sudo dnf -y update
+sudo dnf install wget -y
+wget https://download.onlyoffice.com/docs/docs-install.sh
+printf "n\n" | sudo bash docs-developer-install.sh
+sudo rpm -qa | grep onlyoffice-documentserver
 ```
 
 Next, after script finished installation 
