@@ -136,29 +136,30 @@ Debian, Centos, KylinOS
 
 Run 3 servers: fresh new **Ubuntu** (22.04 and 24.04), **Debian** 12 without installed DocumentServer. Can be from DigitalOcean or can be VirtualBox image with snapshot done before installing DocumentServer.
 
-Install all latest updates
+Run instalation scripts to check all distributions:  
+* Enterprise Edition
 ```
+#!/bin/bash
 sudo apt update && sudo apt upgrade -y
+wget https://download.onlyoffice.com/docs/docs-enterprise-install.sh
+printf "n\n" | sudo bash docs-enterprise-install.sh
+sudo dpkg-query -l | grep onlyoffice-documentserver
 ```
-Install the current documentserver version with the installation script https://github.com/ONLYOFFICE/OneClickInstall-Docs
+* Developer Edition
 ```
-sudo apt install git -y
-git clone https://github.com/ONLYOFFICE/OneClickInstall-Docs
-cd OneClickInstall-Docs
+#!/bin/bash
+sudo apt update && sudo apt upgrade -y
+wget https://download.onlyoffice.com/docs/docs-enterprise-install.sh
+printf "n\n" | sudo bash docs-enterprise-install.sh
+sudo dpkg-query -l | grep onlyoffice-documentserver
 ```
-Install ONLYOFFICE-Docs on the each server:
-
-* EE version, Ubuntu 22.04
+* Community Edition
 ```
-sudo bash docs-enterprise-install.sh # choose N when the install option appears
-```
-* DE version, Debian 12
-```
-sudo bash docs-developer-install.sh # choose N when the install option appears
-```
-* CE version, Ubuntu 24.04
-```
-sudo bash docs-install.sh # choose N when the install option appears
+#!/bin/bash
+sudo apt update && sudo apt upgrade -y
+wget https://download.onlyoffice.com/docs/docs-install.sh
+printf "n\n" | sudo bash docs-developer-install.sh
+sudo dpkg-query -l | grep onlyoffice-documentserver
 ```
 
 Next, after script finished installation 
