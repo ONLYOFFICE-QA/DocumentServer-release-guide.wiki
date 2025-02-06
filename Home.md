@@ -129,7 +129,7 @@ Copy paste manually parts until blank space and xdg-open to run each docker cont
 After it finished downloading browser should open \
 Check that version in browser is correct \
 Do this for all 3 package versions on the different OS: \
-Debian, Centos, KylinOS
+Debian, Centos, KylinOS, Ubuntu(aarch64)
 * In case of KylinOS it is necessary to add several parameters - read more in [the guide](https://helpcenter.onlyoffice.com/installation/docs-community-install-docker-kylinos.aspx). Also check editors in FireFox integrated browser and check custom security profile: kylin-seccomp7.json.
 
 ## After release: check deb version in repo
