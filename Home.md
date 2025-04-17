@@ -46,7 +46,7 @@ sudo dnf -y clean all
 sudo dnf -y update
 sudo dnf install wget -y
 wget https://download.onlyoffice.com/docs/docs-enterprise-install.sh
-printf "n\n" | sudo bash docs-enterprise-install.sh
+printf "n\n" | sudo bash docs-enterprise-install.sh -je true
 sudo rpm -qa | grep onlyoffice-documentserver
 ```
 * Developer Edition
@@ -56,7 +56,7 @@ sudo dnf -y clean all
 sudo dnf -y update
 sudo dnf install wget -y
 wget https://download.onlyoffice.com/docs/docs-developer-install.sh
-printf "n\n" | sudo bash docs-developer-install.sh
+printf "n\n" | sudo bash docs-developer-install.sh -je true
 sudo rpm -qa | grep onlyoffice-documentserver
 ```
 * Community Edition
@@ -66,7 +66,7 @@ sudo dnf -y clean all
 sudo dnf -y update
 sudo dnf install wget -y
 wget https://download.onlyoffice.com/docs/docs-install.sh
-printf "n\n" | sudo bash docs-install.sh
+printf "n\n" | sudo bash docs-install.sh -je true
 sudo rpm -qa | grep onlyoffice-documentserver
 ```
 
@@ -142,7 +142,7 @@ Run instalation scripts to check all distributions:
 #!/bin/bash
 sudo apt update && sudo apt upgrade -y
 wget https://download.onlyoffice.com/docs/docs-enterprise-install.sh
-printf "n\n" | sudo bash docs-enterprise-install.sh
+printf "n\n" | sudo bash docs-enterprise-install.sh -je true
 sudo dpkg-query -l | grep onlyoffice-documentserver
 ```
 * Developer Edition
@@ -150,7 +150,7 @@ sudo dpkg-query -l | grep onlyoffice-documentserver
 #!/bin/bash
 sudo apt update && sudo apt upgrade -y
 wget https://download.onlyoffice.com/docs/docs-developer-install.sh
-printf "n\n" | sudo bash docs-developer-install.sh
+printf "n\n" | sudo bash docs-developer-install.sh -je true
 sudo dpkg-query -l | grep onlyoffice-documentserver
 ```
 * Community Edition
@@ -158,7 +158,7 @@ sudo dpkg-query -l | grep onlyoffice-documentserver
 #!/bin/bash
 sudo apt update && sudo apt upgrade -y
 wget https://download.onlyoffice.com/docs/docs-install.sh
-printf "n\n" | sudo bash docs-install.sh
+printf "n\n" | sudo bash docs-install.sh -je true
 sudo dpkg-query -l | grep onlyoffice-documentserver
 ```
 
