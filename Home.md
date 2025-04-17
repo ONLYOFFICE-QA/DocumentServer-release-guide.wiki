@@ -47,6 +47,7 @@ sudo dnf -y update
 sudo dnf install wget -y
 wget https://download.onlyoffice.com/docs/docs-enterprise-install.sh
 printf "n\n" | sudo bash docs-enterprise-install.sh -je true
+sudo systemctl start ds-example
 sudo rpm -qa | grep onlyoffice-documentserver
 ```
 * Developer Edition
@@ -57,6 +58,7 @@ sudo dnf -y update
 sudo dnf install wget -y
 wget https://download.onlyoffice.com/docs/docs-developer-install.sh
 printf "n\n" | sudo bash docs-developer-install.sh -je true
+sudo systemctl start ds-example
 sudo rpm -qa | grep onlyoffice-documentserver
 ```
 * Community Edition
@@ -67,6 +69,7 @@ sudo dnf -y update
 sudo dnf install wget -y
 wget https://download.onlyoffice.com/docs/docs-install.sh
 printf "n\n" | sudo bash docs-install.sh -je true
+sudo systemctl start ds-example
 sudo rpm -qa | grep onlyoffice-documentserver
 ```
 
@@ -143,6 +146,7 @@ Run instalation scripts to check all distributions:
 sudo apt update && sudo apt upgrade -y
 wget https://download.onlyoffice.com/docs/docs-enterprise-install.sh
 printf "n\n" | sudo bash docs-enterprise-install.sh -je true
+sudo systemctl start ds-example
 sudo dpkg-query -l | grep onlyoffice-documentserver
 ```
 * Developer Edition
@@ -151,6 +155,7 @@ sudo dpkg-query -l | grep onlyoffice-documentserver
 sudo apt update && sudo apt upgrade -y
 wget https://download.onlyoffice.com/docs/docs-developer-install.sh
 printf "n\n" | sudo bash docs-developer-install.sh -je true
+sudo systemctl start ds-example
 sudo dpkg-query -l | grep onlyoffice-documentserver
 ```
 * Community Edition
@@ -159,6 +164,7 @@ sudo dpkg-query -l | grep onlyoffice-documentserver
 sudo apt update && sudo apt upgrade -y
 wget https://download.onlyoffice.com/docs/docs-install.sh
 printf "n\n" | sudo bash docs-install.sh -je true
+sudo systemctl start ds-example
 sudo dpkg-query -l | grep onlyoffice-documentserver
 ```
 
