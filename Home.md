@@ -130,13 +130,16 @@ docker stop ds-release
 docker rm ds-release
 docker rmi onlyoffice/documentserver
 ```
-
 Copy paste manually parts until blank space and xdg-open to run each docker container \
 After it finished downloading browser should open \
 Check that version in browser is correct \
 Do this for all 3 package versions on the different OS: \
 Debian, Centos, KylinOS, Ubuntu(aarch64)
-* In case of KylinOS it is necessary to add several parameters - read more in [the guide](https://helpcenter.onlyoffice.com/installation/docs-community-install-docker-kylinos.aspx). Also check editors in FireFox integrated browser and check custom security profile: kylin-seccomp7.json.
+* In case of KylinOS it is necessary to add several parameters - read more in [the guide](https://helpcenter.onlyoffice.com/installation/docs-community-install-docker-kylinos.aspx). Check editors in FireFox integrated browser and check custom security profile: kylin-seccomp7.json.  
+* Also check versions in docher hub \
+https://hub.docker.com/r/onlyoffice/documentserver-ee/tags \
+https://hub.docker.com/r/onlyoffice/documentserver-de/tags \
+https://hub.docker.com/r/onlyoffice/documentserver/tags
 
 ## After release: check deb version in repo
 
