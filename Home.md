@@ -99,26 +99,6 @@ DocumentServer vX.X.X is release. This bug should be fixed
 
 Use this script
 ```
-docker pull onlyoffice/documentserver
-docker run -itd -p 80:80 -e WOPI_ENABLED=true --name ds-release onlyoffice/documentserver
-sleep 90
-docker exec ds-release bash -c "dpkg -l | grep only"
-docker exec ds-release supervisorctl start all
-xdg-open http://localhost
-
-docker stop ds-release
-docker rm ds-release
-docker rmi onlyoffice/documentserver
-docker pull onlyoffice/documentserver-de
-docker run -itd -p 80:80 -e WOPI_ENABLED=true --name ds-de-release onlyoffice/documentserver-de
-sleep 90
-docker exec ds-de-release bash -c "dpkg -l | grep only"
-docker exec ds-de-release supervisorctl start all
-xdg-open http://localhost
-
-docker stop ds-de-release
-docker rm ds-de-release
-docker rmi onlyoffice/documentserver-de
 docker pull onlyoffice/documentserver-ee
 docker run -itd -p 80:80 -e WOPI_ENABLED=true --name ds-ee-release onlyoffice/documentserver-ee
 sleep 90
@@ -129,6 +109,26 @@ xdg-open http://localhost
 docker stop ds-ee-release
 docker rm ds-ee-release
 docker rmi onlyoffice/documentserver-ee
+docker pull onlyoffice/documentserver-de
+docker run -itd -p 80:80 -e WOPI_ENABLED=true --name ds-de-release onlyoffice/documentserver-de
+sleep 90
+docker exec ds-de-release bash -c "dpkg -l | grep only"
+docker exec ds-de-release supervisorctl start all
+xdg-open http://localhost
+
+docker stop ds-de-release
+docker rm ds-de-release
+docker rmi onlyoffice/documentserver-de
+docker pull onlyoffice/documentserver
+docker run -itd -p 80:80 -e WOPI_ENABLED=true --name ds-release onlyoffice/documentserver
+sleep 90
+docker exec ds-release bash -c "dpkg -l | grep only"
+docker exec ds-release supervisorctl start all
+xdg-open http://localhost
+
+docker stop ds-release
+docker rm ds-release
+docker rmi onlyoffice/documentserver
 ```
 
 Copy paste manually parts until blank space and xdg-open to run each docker container \
